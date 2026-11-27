@@ -19,6 +19,9 @@ OpenCore **1.0.8** EFI for **Lenovo ThinkPad X1 Carbon Gen 9 (`20XWA004CD`)** ta
 | **Audio** | Realtek ALC287 (via Intel SST) |
 | **Trackpad** | SYNA8008 (I2C HID) + PS/2 TrackPoint & Buttons |
 
+<img width="1707" height="1280" alt="a51c60cece16ac08cc28993edceb1bae" src="https://github.com/user-attachments/assets/e9325ae4-88f9-4b72-8b61-9cc37fbc3688" />
+
+
 ## Status
 
 ### Working
@@ -32,6 +35,8 @@ OpenCore **1.0.8** EFI for **Lenovo ThinkPad X1 Carbon Gen 9 (`20XWA004CD`)** ta
 - **Internal 4K eDP Display (`MNE007ZA1-2`)**: Detected in System Settings (`AppleBacklightDisplay`), but backlight/display does not light up due to `WhateverXe` eDP 1.4 link-training limitations. Use an external USB-C/HDMI display for now.
 - **Bluetooth**: Scans nearby devices, fails to pair/connect.
 - **Audio (ALC287)**: Not working yet (`AppleALC` with `layout-id` 11 / 21 tested).
+ <img width="1702" height="1276" alt="00cc659be3e39e09ade43cfbb366fa26" src="https://github.com/user-attachments/assets/373cc43e-9011-49d7-a288-8bfcce48c185" />
+
 
 ## Key `boot-args`
 ```

@@ -1,3 +1,5 @@
+**English** | [简体中文](README_zh.md)
+
 # ThinkPad X1 Carbon Gen 9 (2021) Hackintosh EFI
 
 OpenCore **1.0.8** EFI for **Lenovo ThinkPad X1 Carbon Gen 9 (`20XWA004CD`)** targeting **macOS Tahoe 26.7.3 (25G342)**.

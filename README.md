@@ -38,7 +38,7 @@ OpenCore **1.0.8** EFI for **Lenovo ThinkPad X1 Carbon Gen 9 (`20XWA004CD`)** ru
 
 <img src="screenshots/03-internal-display-brightness.png" width="520" alt="Internal Display HiDPI, Brightness Slider and Display P3" />
 
-- ✅ **Wi-Fi** (`AirportItlwm.kext` 2.4.0 alpha Tahoe build — 5 GHz & personal hotspot verified; 802.1X Enterprise networks such as `RUC-Mobile` may fail, while captive-portal networks such as `RUC-Web` work)
+- ✅ **Wi-Fi** (`AirportItlwm.kext` 2.4.0 alpha Tahoe build — 5 GHz & personal hotspot verified; 802.1X Enterprise networks such as `Your-Company-Wifi` may fail, while captive-portal networks such as `Starbucks Free WIFI` work)
 - ✅ **Bluetooth** (`IntelBluetoothFirmware.kext` 2.5.2 + `IntelBTPatcher.kext` 2.5.2 + `BlueToolFixup.kext` 2.7.2 — tested pairing with Logitech K580 keyboard)
 - ✅ **Trackpad, TrackPoint & Physical Buttons** (`VoodooI2C.kext` 2.9.1 + `VoodooI2CHID.kext` + `SSDT-XOSI.aml` + `-vi2c-force-polling`; `VoodooPS2Controller.kext` 2.3.7)
 - ✅ **Keyboard backlight & Keyboard function keys** (`ReYogaSMC.kext` 2.1.0 + `BrightnessKeys.kext` 1.0.3)

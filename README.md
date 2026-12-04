@@ -51,6 +51,7 @@ OpenCore **1.0.8** EFI for **Lenovo ThinkPad X1 Carbon Gen 9 (`20XWA004CD`)** ru
 - ✅ **Audio output (Internal Speakers)** (`SimpleHDA.kext` 1.0.2 + `AppleALC.kext` 1.9.8 with `layout-id=21`)
 - ✅ **USB storage devices** (`USBToolBox.kext` 1.2.0 + `UTBDefault.kext` 1.0)
 - ✅ **Apple ID sign-in**, **Built-in Camera**, **Battery Status**, and **Location Services**
+- ✅ **Graphical Boot Picker (OpenCanopy)** (`Acidanthera\GoldenGate` theme from [Acidanthera/OcBinaryData](https://github.com/acidanthera/OcBinaryData) with `Resolution=Max` & `UIScale=2` for 4K HiDPI)
 
 <details>
 <summary>More Screenshots (Wi-Fi, Bluetooth, Battery, Audio Output, Location)</summary>
@@ -104,5 +105,5 @@ keepsyms=1 debug=0x100 -allow3d -igfxdvmt -disablegfxfirmware -vi2c-force-pollin
 - **[retropineaple/ForbiddenItlwm](https://github.com/retropineaple/ForbiddenItlwm)** (`0.7.0-alpha.4` AWDL/AirDrop + 802.1X fixes + `BTLEAdvFixup`)
 - **[labrouss/RidgeKey](https://github.com/labrouss/RidgeKey)** (Touch ID-style fingerprint authentication for macOS)
 - **[laobamac/SimpleHDA](https://github.com/laobamac/SimpleHDA)** (macOS Tahoe AppleHDA restoration)
-- **Acidanthera** (OpenCore, Lilu, AppleALC, VirtualSMC, VoodooPS2, BrightnessKeys, NVMeFix, BlueToolFixup)
+- **Acidanthera** (OpenCore, OpenCanopy & OcBinaryData, Lilu, AppleALC, VirtualSMC, VoodooPS2, BrightnessKeys, NVMeFix, BlueToolFixup)
 - **OpenIntelWireless**, **VoodooI2C**, **USBToolBox**, **ReYogaSMC**, **1Revenger1** (ECEnabler), **dhinakg** (AMFIPass)

@@ -51,6 +51,7 @@
 - ✅ **音频输出（内置扬声器）**（`SimpleHDA.kext` 1.0.2 + `AppleALC.kext` 1.9.8，`layout-id=21`）
 - ✅ **USB 存储设备与高速口**（`USBToolBox.kext` 1.2.0 + `UTBDefault.kext` 1.0）
 - ✅ **Apple ID 登录**、**内置摄像头**、**电池电量显示**、**系统定位服务**
+- ✅ **图形化引导选单（OpenCanopy）**（采用 [Acidanthera/OcBinaryData](https://github.com/acidanthera/OcBinaryData) 的 `GoldenGate` 主题，配合 `Resolution=Max` 与 `UIScale=2` 适配 4K HiDPI 高分屏）
 
 <details>
 <summary>更多实测截图（Wi-Fi、蓝牙、电池、音频输出、定位）</summary>
@@ -104,5 +105,5 @@ keepsyms=1 debug=0x100 -allow3d -igfxdvmt -disablegfxfirmware -vi2c-force-pollin
 - **[retropineaple/ForbiddenItlwm](https://github.com/retropineaple/ForbiddenItlwm)**（`0.7.0-alpha.4` AWDL/隔空投送、802.1X 修复与 `BTLEAdvFixup`）
 - **[labrouss/RidgeKey](https://github.com/labrouss/RidgeKey)**（类 Touch ID 指纹登录与授权工具）
 - **[laobamac/SimpleHDA](https://github.com/laobamac/SimpleHDA)**（Tahoe 原版 AppleHDA 内存还原）
-- **Acidanthera**（OpenCore、Lilu、AppleALC、VirtualSMC、VoodooPS2、BrightnessKeys、NVMeFix、BlueToolFixup）
+- **Acidanthera**（OpenCore、OpenCanopy 与 OcBinaryData、Lilu、AppleALC、VirtualSMC、VoodooPS2、BrightnessKeys、NVMeFix、BlueToolFixup）
 - **OpenIntelWireless**、**VoodooI2C**、**USBToolBox**、**ReYogaSMC**、**1Revenger1**（ECEnabler）、**dhinakg**（AMFIPass）
